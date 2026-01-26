@@ -29,4 +29,4 @@ if choice == '1':
 elif choice == '2':
     print('The Dispersion is ', find_dispersion(dates))
 elif choice == '3':
-    print('The Standard Deviation is ', find_standard_deviation(dates)) hello
+    print('The Standard Deviation is ', find_standard_deviation(dates))
